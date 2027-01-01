@@ -6,7 +6,7 @@ Author: Gehad Gamal · Group 2 · 31 December 2026
 
 Dot Bookstore’s old site is a set of hand-edited pages. The book list is out of date, it is slow on phones, and customers cannot order or ask to be notified. The new site has not been built yet, so I audited my own live page as a starting baseline.
 
-Three problems from my audit:
+Three problems found on my live page:
 
 - The page has no meta description, so search results cannot show a chosen summary.
 - The browser logs a 404 error because `favicon.ico` is missing.
